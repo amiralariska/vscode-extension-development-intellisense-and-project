@@ -1,6 +1,6 @@
 {
-  "name": "vscode-extension-development-project",
-  "displayName": "VSCODE Extension Development Intellisense And Project",
+  "name": "vscode-extension-development-intellisense",
+  "displayName": "VSCODE Extension Development Intellisense",
   "description": "Launch VSCODE Extension with Development",
   "publisher": "amiralariska",
   "icon": "icon/vscode-extension-development-intellisense-and-project-logo.jpg",
@@ -62,23 +62,23 @@
     "Debugging"
   ],
   "activationEvents": [
-    "onCommand:vscode-extension-development-project",
+    "onCommand:vscode-extension-development-intellisense",
     "onLanguage:jsonc"
   ],
   "main": "./extension.js",
   "contributes": {
     "commands": [
       {
-        "command": "vscode-extension-development-project.showDocumentation",
-        "title": "VSCODE Extension Development Intellisense and Project: Show Documentation"
+        "command": "vscode-extension-development-intellisense.showDocumentation",
+        "title": "VSCODE Extension Development Intellisense: Show Documentation"
       },
       {
-        "command": "vscode-extension-development-project.showChangelog",
-        "title": "VSCODE Extension Development Intellisense and Project: Show Release Notes(Changelog)"
+        "command": "vscode-extension-development-intellisense.showChangelog",
+        "title": "VSCODE Extension Development Intellisense: Show Release Notes(Changelog)"
       },
       {
-        "command": "vscode-extension-development-project.createtheLaunchJson",
-        "title": "VSCODE Extension Development Intellisense and Project: Create the launch.json"
+        "command": "vscode-extension-development-intellisense.createtheLaunchJson",
+        "title": "VSCODE Extension Development Intellisense: Create the launch.json"
       }
     ]
   },

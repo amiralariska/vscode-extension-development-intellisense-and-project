@@ -70,7 +70,7 @@ code{
 </head>
 <body>
     <div class="main-changelog-content">
-		<img src="https://raw.githubusercontent.com/amiralariska/vscode-extension-development-intellisense/refs/heads/vscode-extension-development-intellisense/icon/vscode-extension-development-intellisense-logo.jpg" class="vscode-extension-development-intellisense-logo" alt="VSCODE Logo">
+		<img src="https://raw.githubusercontent.com/amiralariska/vscode-extension-development-intellisense-and-project/refs/heads/vscode-extension-development-intellisense-and-project/icon/vscode-extension-development-intellisense-and-project-logo.jpg" class="vscode-extension-development-intellisense-logo" alt="VSCODE Logo">
 		<h1>VSCODE Extension Development Intellisense And Project Version For VSCODE</h1>
 		<p>The History Of VSCODE Extension Development Intellisense And Project Version</p>
 	</div>

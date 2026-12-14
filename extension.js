@@ -97,7 +97,7 @@ function activate(context) {
 		});
 	});
 	
-	const changelogWebview = vscode.commands.registerCommand('vscode-extension-development-projectvscode-extension-development-project.showChangelog', () => {
+	const changelogWebview = vscode.commands.registerCommand('vscode-extension-development-intellisense.showChangelog', () => {
 		const panel = vscode.window.createWebviewPanel(
 			'vscodeExtensionDevelopmentIntellisenseandProjectChangelog',
 			'VSCODE Extension Development Intellisense And Project Release Notes',
@@ -105,7 +105,7 @@ function activate(context) {
 			{}
 		);
 
-		const markdownchangelogPath = path.join(context.extensionPath, 'vscode-extension-development-projectvscode-extension-development-project-changelog.md');
+		const markdownchangelogPath = path.join(context.extensionPath, 'vscode-extension-development-intellisense-and-project-changelog.md');
 		fs.readFile(markdownchangelogPath, 'utf8', (err, data) => {
 			if (err) {
 				vscode.window.showErrorMessage('Could not load changelog file');
@@ -115,32 +115,47 @@ function activate(context) {
 		});
 	});
 	// Make the launch.json file in the command palette
-	const createtheLaunchJson = vscode.commands.registerCommand('vscode-extension-development-projectvscode-extension-development-project.createtheLaunchJson', () => {
+	const createtheLaunchJson = vscode.commands.registerCommand(
+	'vscode-extension-development-intellisense.createtheLaunchJson',
+	async () => {
 		const workspaceFolders = vscode.workspace.workspaceFolders;
-		if (!workspaceFolders) {
+		if (!workspaceFolders || workspaceFolders.length === 0) {
 			vscode.window.showErrorMessage('Please open a workspace first');
 			return;
 		}
-		const workspaceFolder = workspaceFolders[0];
-		const launchJsonPath = path.join(workspaceFolder.uri.fsPath, '.vscode', 'launch.json');
-		fs.access(launchJsonPath, fs.constants.F_OK, (err) => {
-			if (err) {
-				// File doesn't exist, create it
-				fs.writeFile(launchJsonPath, JSON.stringify({
-					"version": "2.0.0",
-					"configurations": []
-				}, null, 2), (err) => {
-					if (err) {
-						vscode.window.showErrorMessage('Could not create launch.json file');
-						return;
-					}
-					vscode.window.showInformationMessage('VSCODE Launch Configuration: launch.json file created successfully');
-				});
-			} else {
-				vscode.window.showInformationMessage('VSCODE Launch Configuration: launch.json file already exists');
+
+		const vscodeDirectory = path.join(workspaceFolders[0].uri.fsPath, '.vscode');
+		const launchJsonPath = path.join(vscodeDirectory, 'launch.json');
+
+		try {
+			await fs.promises.mkdir(vscodeDirectory, { recursive: true });
+
+			await fs.promises.writeFile(
+				launchJsonPath,
+				JSON.stringify({
+					version: '0.2.0',
+					configurations: []
+				}, null, 2),
+				{ encoding: 'utf8', flag: 'wx' }
+			);
+
+			vscode.window.showInformationMessage(
+				'VSCODE Launch Configuration: launch.json file created successfully'
+			);
+		} catch (err) {
+			if (err.code === 'EEXIST') {
+				vscode.window.showInformationMessage(
+					'VSCODE Launch Configuration: launch.json file already exists'
+				);
+				return;
 			}
-		});
-	});
+
+			vscode.window.showErrorMessage(
+				`Could not create launch.json file: ${err.message}`
+			);
+		}
+	}
+);
 
 	context.subscriptions.push(launchjsonautocomplete, docsWebview, changelogWebview, createtheLaunchJson);
 }

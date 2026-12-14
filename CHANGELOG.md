@@ -80,4 +80,3 @@
 ### README Updates
 - Update README.md to reflect the renaming of the extension to "VSCODE Extension Development Intellisense And Project"
 - Add the vscode extension installs rankings for 1k, 5k, and 10k installs
-- Add the previous version download link for users who want to revert back to v0.1.5 from the VSCODE Extension Development Intellisense

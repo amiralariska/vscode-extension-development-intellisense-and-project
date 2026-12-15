@@ -76,3 +76,6 @@
 ## 0.1.7
 ### VSCODE Extension Development Intellisense Updates
 - Update VSCODE Extension Development Intellisense for the changelog changes
+
+### README Updates
+- Update README.md to reflect the renaming of the extension from "VSCODE Extension Development Intellisense And Project" to "VSCODE Extension Development Intellisense"

@@ -11,7 +11,7 @@
 3. And now your vscode extension development intellisense and project has been installed
 4. Done.
 
-### How to Read The Documentation In VSCODE Extension Development Intellisense And Project
+### How to Read The Documentation In VSCODE Extension Development Intellisense
 1. To Open VSCODE Command Pallete Press `Ctrl+Shift+P` (on Windows) or `Cmd+Shift+P` (on Mac)
 [![VSCODE Intellisense And Project Docs Tutorial](https://raw.githubusercontent.com/amiralariska/vscode-extension-development-intellisense-and-project/refs/heads/vscode-extension-development-intellisense-and-project/vscode-extension-development-intellisense-and-project-docs/vscode-extension-development-intellisense-and-project-docs-tutorial.gif)](https://raw.githubusercontent.com/amiralariska/vscode-extension-development-intellisense-and-project/refs/heads/vscode-extension-development-intellisense-and-project/vscode-extension-development-intellisense-and-project-docs/vscode-extension-development-intellisense-and-project-docs-tutorial.gif)
 2. Typing VSCODE Extension Development Intellisense: Show Documentation and hit enter

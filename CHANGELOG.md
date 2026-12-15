@@ -1,7 +1,7 @@
 <p align="center">
     <img src="https://raw.githubusercontent.com/amiralariska/vscode-extension-development-intellisense-and-project/refs/heads/vscode-extension-development-intellisense-and-project/icon/vscode-extension-development-intellisense-and-project-logo.jpg" alt="VSCODE Logo">
-    <h1 align="center">VSCODE Extension Development Intellisense And Project Version For VSCODE</h1>
-    <p align="center">The History Of VSCODE Extension Development Intellisense And Project Version</p>
+    <h1 align="center">VSCODE Extension Development Intellisense Version For VSCODE</h1>
+    <p align="center">The History Of VSCODE Extension Development Intellisense Version</p>
 </p>
 
 ## 0.0.1
@@ -77,5 +77,8 @@
 - Rename all VSCODE Extension Development Intellisense files to VSCODE Extension Development Intellisense And Project from "vscode-extension-development-intellisense" to "vscode-extension-development-intellisense-and-project"
 
 ### README Updates
-- Update README.md to reflect the renaming of the extension to "VSCODE Extension Development Intellisense And Project"
 - Add the vscode extension installs rankings for 1k, 5k, and 10k installs
+
+## 0.1.7
+### VSCODE Extension Development Intellisense Updates
+- Update VSCODE Extension Development Intellisense for the changelog changes
